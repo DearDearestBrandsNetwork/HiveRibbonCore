@@ -1,0 +1,5 @@
+create digital_art {
+  style: li_ziqi_traditional;
+  elements: nature + technology;
+  mint_as: nft_collection;
+}

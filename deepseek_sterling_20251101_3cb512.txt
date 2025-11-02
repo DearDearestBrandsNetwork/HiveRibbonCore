@@ -1,0 +1,5 @@
+plan business_growth {
+  timeline: 2025_2026;
+  align_with: chinese_new_year_energy;
+  targets: 20%_growth;
+}
